@@ -1,22 +1,21 @@
 # Kauã Segabinazzi
 
-Software engineer moving into **gameplay programming**. I write C# for a living (.NET, since 2022) and build games in Python/Pygame, Unity and Unreal Engine 5.
+Software engineer moving into **gameplay programming**. I have written C# for a living since 2022 (.NET, Azure DevOps pipelines), and I build my Unity games around an engine-independent core covered by unit tests.
 
 ## Games
 
 | Project | What it is |
 | --- | --- |
-| **ChessMania** *(private)* | Chess roguelike in Unity 6 (C#). Score points with captures and checks to beat each round across five phases with boss rules, then spend gold in a shop on pieces, talismans and cards; Endless mode for after the last boss. Pure C# game core and minimax AI, covered by unit tests. |
-| **Rush** *(private, in development)* | Third-person 3D movement platformer in Unity 6 (C#) built around speed: slope momentum, ground snapping, fast-fall, timed perfect landings and a dash, all driven by a movement state machine. Short time-trial levels with a ghost replay of your best run are next. Game-feel logic (coyote time, input buffering) is pure C# covered by unit tests. |
-| [**BloodLost**](https://github.com/Kauasegabinazzi/BloodLost) | 2D castle action game written in Python with Pygame, no engine. Whip and knife combat, five stages, a Dracula boss fight, and colour-vision modes for colour-blind players. |
-| [**Solar System**](https://github.com/Kauasegabinazzi/SolarSystem) | Interactive 3D solar system in Unity 6 (C#): orbits drawn from vector maths, click a planet to focus the camera. |
-| [**Plane Game**](https://github.com/Kauasegabinazzi/Plane-Game) | Endless 2D flying game in Unity (C#) with difficulty that ramps up over time. |
+| **Rush** · [play](https://kaluhnat.itch.io/rush) · [code](https://github.com/Kauasegabinazzi/Rush) | Third-person 3D momentum platformer in Unity 6 (C#, URP). A movement state machine drives slope momentum, ground snapping, fast-fall, timed perfect landings and a dash. A collapse wave chases you through three handcrafted levels, and a ghost replays your best run. Coyote time, input buffering and the dash meter are pure C# with unit tests. |
+| **ChessMania** *(code private)* | Chess roguelike in Unity 6 (C#). Beat score targets across five phases with boss rules, then spend gold on pieces, talismans and cards; Endless mode after the last boss. Negamax AI with alpha-beta pruning and Zobrist hashing, running off the main thread. The rules, AI and run logic are pure C# with about 190 unit tests. |
+| **Blind Spot** *(in development)* | Top-down stealth game in Unity 6 (C#) about guard AI. A hand-written behaviour tree on NavMesh, a vision cone with occlusion, hearing along NavMesh paths, a suspicion meter, and a coordinated search that splits the area between guards. About 170 unit tests. |
+| **BloodLost** · [play](https://kaluhnat.itch.io/bloodlost) · [code](https://github.com/Kauasegabinazzi/BloodLost) | 2D castle action game in Python with pygame-ce, no engine. Whip and knife combat, five stages, a Dracula boss with several attack patterns, English and Portuguese, colour-vision modes, and Windows/Linux builds through GitHub Actions. |
 
-Play them on [itch.io](https://kaluhnat.itch.io). Environment art in Unreal Engine 5 is on [ArtStation](https://www.artstation.com/kaluhnat).
+Smaller Unity projects: [Solar System](https://github.com/Kauasegabinazzi/SolarSystem) (orbits from vector maths) and [Plane Game](https://github.com/Kauasegabinazzi/Plane-Game) (endless 2D flyer). Environment art in Unreal Engine 5 is on [ArtStation](https://www.artstation.com/kaluhnat).
 
 ## Tech
 
-C# · C++ · Python · Unity · Unreal Engine 5 · Pygame · Git · Azure DevOps
+C# · .NET · Python · C++ · Unity (URP, Input System, Cinemachine, NavMesh) · Unity Test Framework · Unreal Engine 5 · pygame-ce · Git · GitHub Actions · Azure DevOps
 
 ## Contact
 
